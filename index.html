@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#183d32" />
+  <title>A Little Birthday Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+  <!-- PAGE 1: OPENING -->
+  <section class="page intro active" id="opening">
+    <div class="corner-note">a little birthday surprise</div>
+    <div class="intro-inner">
+      <div class="eyebrow">14 December · made just for you</div>
+      <div class="birthday-stamp">17 <span>✦</span></div>
+      <h1>Hey, Sayang!</h1>
+      <p class="intro-copy">I made a little something for you.<br>Nothing fancy, just a small surprise from me to you.</p>
+      <div class="record-wrap">
+        <div class="tonearm"></div>
+        <div class="record" id="record"><span>♡</span></div>
+      </div>
+      <button class="play" id="playBtn">Open your surprise <span>↗</span></button>
+      <div class="hint">take your time, enjoy every little page</div>
+    </div>
+    <div class="bottom-note">A DAY MADE A LITTLE MORE SPECIAL</div>
+  </section>
+
+  <!-- PAGE 2: BIRTHDAY GREETING -->
+  <section class="page birthday" id="birthday">
+    <div class="birthday-decor decor-left">✦</div>
+    <div class="birthday-decor decor-right">✧</div>
+    <div class="content birthday-content">
+      <div class="tag">Today is your day · 14.12</div>
+      <div class="cake-icon" aria-hidden="true">🎂</div>
+      <p class="tiny-kicker">A NEW CHAPTER BEGINS</p>
+      <h2>Happy 17th<br><em>Birthday, Sayang!</em></h2>
+      <p class="sub">Finally, 17! Semoga tahun ini bawa lebih banyak hal baik, cerita seru, dan alasan buat kamu bahagia. One step closer to all the things you've been dreaming of.</p>
+      <div class="wish-note">Make a wish. You deserve good things. ♡</div>
+      <div class="date-pill">14 DECEMBER · SEVENTEEN</div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: MEMORIES. Replace image files in the images folder. -->
+  <section class="page memories" id="memories">
+    <div class="content memories-content">
+      <div class="tag">A little collection of us</div>
+      <h2>Little Moments,<br><em>Sweet Memories.</em></h2>
+      <p class="desc">Some are random, some are simple, but all of them mean something to me. Here are a few moments I want to keep.</p>
+
+      <div class="gallery-shell">
+        <div class="gallery" id="gallery">
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox5.png" alt="Memory 1"><div class="photo-placeholder">your photo<br>goes here ♡</div></div><figcaption>our little gaming world</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/bby1.png" alt="Memory 2"><div class="photo-placeholder">a little moment<br>to keep</div></div><figcaption>my favorite person</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox1.png" alt="Memory 3"><div class="photo-placeholder">a memory<br>with you</div></div><figcaption>another day, another memory</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox2.png" alt="Memory 4"><div class="photo-placeholder">little things<br>matter</div></div><figcaption>just us being silly</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/ml1.png" alt="Memory 5"><div class="photo-placeholder">our kind of<br>moment</div></div><figcaption>my favorite teammate</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/bby2.png" alt="Memory 6"><div class="photo-placeholder">a favorite<br>memory</div></div><figcaption>handsome as always</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox4.png" alt="Memory 7"><div class="photo-placeholder">another page<br>of us</div></div><figcaption>one of my favorite moments</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox3.png" alt="Memory 8"><div class="photo-placeholder">good times<br>only</div></div><figcaption>collecting memories with you</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/bby3.png" alt="Memory 9"><div class="photo-placeholder">a moment<br>to remember</div></div><figcaption>the birthday boy!!!</figcaption></figure>
+          <figure class="photo"><div class="photo-frame"><img src="images/roblox6.png" alt="Memory 10"><div class="photo-placeholder">more memories<br>to come ♡</div></div><figcaption>more memories to come</figcaption></figure>
+        </div>
+        <div class="gallery-controls">
+          <button type="button" id="photoPrev" aria-label="Previous photos">←</button>
+          <span id="photoCount">01 / 05</span>
+          <button type="button" id="photoNext" aria-label="Next photos">→</button>
+        </div>
+      </div>
+      <p class="memory-footnote">10 little spaces for 10 of your favorite photos.</p>
+    </div>
+  </section>
+
+  <!-- PAGE 4: LETTER -->
+  <section class="page letter" id="letter">
+    <div class="letter-card">
+      <div class="letter-flower">✿</div>
+      <div class="tag letter-tag">A little note from me</div>
+      <h2>Dear Sayang,</h2>
+      <p>Happy birthday yang ke-17! Semoga di umur baru ini kamu selalu sehat, dikelilingi hal-hal baik, dan diberi kelancaran buat semua yang lagi kamu usahakan.</p>
+      <p>Thank you for being part of my days. Aku senang bisa berbagi cerita, ketawa karena hal random, dan bikin banyak little memories bareng kamu.</p>
+      <p>Kalau nanti ada hari yang terasa berat, jangan lupa istirahat dan kasih waktu buat diri sendiri, okay? You don't have to figure everything out at once. I'm always rooting for you.</p>
+      <p>Semoga umur 17 ini jadi chapter yang menyenangkan. Have fun, enjoy your day, and jangan lupa sama cewek lucu kamu ini kiwww, eeheheehe.</p>
+      <div class="sign">With love,<br><strong>From Your Princess Ririn ♡</strong></div>
+    </div>
+  </section>
+
+  <!-- PAGE 5: CLOSING -->
+  <section class="page closing" id="closing">
+    <div class="closing-stars" aria-hidden="true">✦　✧　✦</div>
+    <div class="content closing-content">
+      <div class="tag">Before you go...</div>
+      <div class="closing-cake">🎁</div>
+      <h2>That's all,<br><em>birthday boy.</em></h2>
+      <p>That's my little surprise for you. I hope it made you smile, even just a little.</p>
+      <p>Have the best 17th, Sayang. Here's to more laughs, more memories, and good things ahead.</p>
+      <div class="closing-sign">From Your Princess <span>♡</span></div>
+      <div class="tiny">MADE WITH LOVE · 14 DECEMBER</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
